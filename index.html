@@ -195,7 +195,7 @@ tr:hover .row-del, .script-block:hover .row-del { opacity: 1; }
     <span class="sync-pill" id="syncPill" style="display:none"><i class="loader-ring" id="syncLoader" style="display:none"></i><span id="syncText">本地模式</span></span>
     <nav class="textnav">
       <button class="textnav-item is-active" data-tab="groom">男方婚礼</button>
-      <button class="textnav-item" data-tab="bride">女方答谢宴</button>
+      <button class="textnav-item" data-tab="bride">女方婚礼</button>
       <button class="textnav-item" data-tab="checklist">前置准备清单</button>
     </nav>
   </header>
@@ -313,11 +313,11 @@ tr:hover .row-del, .script-block:hover .row-del { opacity: 1; }
       </div>
     </section>
 
-    <!-- ========== 女方答谢宴 ========== -->
+    <!-- ========== 女方婚礼 ========== -->
     <section class="tab-panel" id="tab-bride">
-      <p class="eyebrow">Appreciation Banquet · 新娘家主场</p>
-      <h1 class="display">女方答谢宴<span class="accent">流程</span></h1>
-      <p class="lede">答谢宴从简：以感谢女方亲友为主，流程参考男方婚礼精简（可按实际时间整体平移）</p>
+      <p class="eyebrow">Wedding Ceremony · 新娘家主场</p>
+      <h1 class="display">女方婚礼<span class="accent">流程</span></h1>
+      <p class="lede">07:30 新娘妆发 · 11:00 签到 · 11:55《APT》 · 12:05 童年 AI 视频 · 12:08 携手入场 · 首道菜上桌后举杯</p>
 
       <div class="toolbar">
         <button class="btn btn-secondary btn-sm" onclick="addRow('brideTable')">＋ 添加环节</button>
@@ -332,18 +332,46 @@ tr:hover .row-del, .script-block:hover .row-del { opacity: 1; }
             <tr><th>时间</th><th>环节</th><th>说明</th><th>负责人（工作说明）</th><th>对应材料</th></tr>
           </thead>
           <tbody>
-            <tr><td class="time-cell">11:00-11:25</td><td>宾客签到、暖场</td><td>放轻快音乐，亲友合影</td><td class="owner-cell">伴娘<span class="owner-desc">引导签到、播放暖场音乐</span></td><td>签到本、签到笔、暖场歌单</td></tr>
-            <tr><td class="time-cell">11:25-11:30</td><td>宾客落座</td><td>双方父母主桌就座，音响、话筒确认</td><td class="owner-cell">伴郎<span class="owner-desc">引导入座、检查设备</span></td><td>话筒×2、音响、座位表</td></tr>
-            <tr><td class="time-cell">11:30-11:33</td><td>新娘开场</td><td>欢迎女方亲友，说明仪式简短约15分钟</td><td class="owner-cell">新娘<span class="owner-desc">主持开场，语气轻松</span></td><td>台词稿、话筒</td></tr>
-            <tr><td class="time-cell">11:33-11:36</td><td>新人共同入场</td><td>新人携手入场，向宾客致意</td><td class="owner-cell">新郎、新娘<span class="owner-desc">伴郎播放入场音乐</span></td><td>入场音乐</td></tr>
-            <tr><td class="time-cell">11:36-11:39</td><td>新娘答谢讲话</td><td>感谢父母养育、感谢娘家亲友多年来的照顾</td><td class="owner-cell">新娘<span class="owner-desc">控制在3分钟内</span></td><td>台词稿</td></tr>
-            <tr><td class="time-cell">11:39-11:41</td><td>新郎致谢</td><td>感谢岳父岳母信任、感谢女方亲友接纳</td><td class="owner-cell">新郎<span class="owner-desc">简短真诚，1-2分钟</span></td><td>台词稿</td></tr>
-            <tr><td class="time-cell">11:41-11:45</td><td>女方父母讲话</td><td>答谢亲友、送上对新人的祝福</td><td class="owner-cell">女方父母<span class="owner-desc">一位代表即可，2分钟内；新郎递话筒</span></td><td>话筒、发言稿（备用）</td></tr>
-            <tr><td class="time-cell">11:45-11:48</td><td>举杯祝酒、开席</td><td>新人共同举杯致谢，宣布开席</td><td class="owner-cell">新郎、新娘<span class="owner-desc">带领全场举杯；酒店同步上菜</span></td><td>酒杯、开席通知</td></tr>
-            <tr><td class="time-cell">11:48 起</td><td>吃席、逐桌敬酒</td><td>约12:00开始逐桌敬酒答谢</td><td class="owner-cell">新人、伴娘<span class="owner-desc">伴娘陪同敬酒、收红包</span></td><td>敬酒服（可换装）、酒杯、红包袋</td></tr>
+            <tr><td class="time-cell">07:30 起</td><td>新娘妆发</td><td>选轻便礼服，方便从门口直接走到主桌、逐桌敬酒。</td><td class="owner-cell">新娘、妆发老师</td><td>妆发用品、轻便礼服、婚鞋、配饰</td></tr>
+            <tr><td class="time-cell">10:00–10:20</td><td>抵达婚宴酒店、设备检查</td><td>距离 11:00 签到留出一小时。逐项试音响、话筒和投屏。</td><td class="owner-cell">新人、酒店对接人、音控</td><td>两支话筒、备用电池、播放电脑、U 盘、两个视频、合照 PPT、歌单</td></tr>
+            <tr><td class="time-cell">10:20–10:40</td><td>流程彩排</td><td>确认站位、父母发言顺序和递话筒的人。完整走一遍门口到主桌的路线，试接童年视频片尾与入场曲。</td><td class="owner-cell">新人、双方父母、暖场主持、亲友、音控</td><td>流程表、主持提示卡、话筒、入场曲</td></tr>
+            <tr><td class="time-cell">10:40–11:00</td><td>准备签到</td><td>摆好签到台，核对桌次、座位和礼金登记用品。</td><td class="owner-cell">签到亲友、迎宾亲友、酒店对接人</td><td>礼金登记簿、笔、红包收纳袋、座位表</td></tr>
+            <tr><td class="time-cell">11:00 起</td><td>宾客签到与迎宾</td><td>一位亲友专门登记礼金，另一位认人、迎宾、引座。厅内低声播放迎宾音乐。</td><td class="owner-cell">签到亲友、迎宾亲友、音控</td><td>礼金登记簿、笔、红包收纳袋、座位表、迎宾歌单</td></tr>
+            <tr><td class="time-cell">11:55–11:59</td><td>《APT》暖场</td><td>每遍 2 分钟，连播两遍。播完切回迎宾音乐。</td><td class="owner-cell">音控、迎宾亲友</td><td>《APT》视频、迎宾歌单</td></tr>
+            <tr><td class="time-cell">12:02–12:05</td><td>简短暖场、新人候场</td><td>暖场主持欢迎来宾、请大家就座，并用一句话引出童年视频。新人在门后候场，亲友确认就位后示意音控。</td><td class="owner-cell">暖场主持、新人、迎宾亲友、音控</td><td>话筒、主持提示卡</td></tr>
+            <tr><td class="time-cell">12:05–12:08</td><td>播放童年 AI 视频</td><td>暖场主持说完“请看大屏幕”，音控按 12:05 开播。视频播放 3 分钟，片尾直接接入场曲，12:08 开门。</td><td class="owner-cell">音控、新人、迎宾亲友</td><td>童年 AI 视频、入场曲</td></tr>
+            <tr><td class="time-cell">12:08–12:11</td><td>新人携手入场</td><td>入场曲响起后，新人从门口直接走到主桌前的发言位置。站定后音乐压低，亲友递上两支话筒，新郎新娘共同开场。</td><td class="owner-cell">新人、音控、递话筒的亲友、摄影师</td><td>入场曲、两支话筒、主持稿、拍摄设备</td></tr>
+            <tr><td class="time-cell">12:11–12:16</td><td>双方父母致辞</td><td>由新郎新娘邀请双方父母致辞，两边合计控制在 5 分钟内。亲友按彩排顺序递话筒。</td><td class="owner-cell">双方父母、递话筒的亲友</td><td>话筒、发言稿（如有）</td></tr>
+            <tr><td class="time-cell">12:16–12:19</td><td>新娘致谢</td><td>用三句话谢谢到场亲友、谢谢平时照顾，请大家稍后一起举杯。</td><td class="owner-cell">新娘、递话筒的亲友</td><td>致谢提示卡、话筒</td></tr>
+            <tr><td class="time-cell">12:19–约 12:28</td><td>准备开席</td><td>厅内恢复轻音乐，酒店协调首道菜上桌。</td><td class="owner-cell">酒店宴会团队、音控</td><td>上菜安排、宴会歌单</td></tr>
+            <tr><td class="time-cell">约 12:28</td><td>举杯开席</td><td>第一道菜上桌后，新人带大家举杯。开席以出菜为准。</td><td class="owner-cell">新人、酒店宴会团队</td><td>杯具、酒水或饮料、话筒</td></tr>
+            <tr><td class="time-cell">约 12:58 起</td><td>逐桌敬酒</td><td>从长辈桌开始，一桌一起举一次杯，见面先叫称呼。第一桌开始时上屏循环新人合照 PPT，静音播放，声音走宴会歌单。</td><td class="owner-cell">新人、引桌亲友、音控、酒店宴会团队</td><td>新人合照 PPT 或 MP4、敬酒杯、酒水或饮料、托盘、桌次表、宴会歌单</td></tr>
+            <tr><td class="time-cell">约 14:08 起</td><td>新人送客</td><td>最后一桌敬酒结束后停播合照 PPT。新人到门口，等亲友走近再当面道谢。</td><td class="owner-cell">新人、音控、摄影师</td><td>送客音乐、拍摄设备</td></tr>
           </tbody>
         </table>
       </div>
+          <h2 class="headline">暖场、入场与主持词</h2>
+      <div class="script-block"><h3 class="script-title">12:02 暖场主持｜请宾客就座</h3><div class="script-body"><strong>负责人</strong>　暖场主持负责口播，迎宾亲友确认新人就位，音控接视频。
+<strong>物料</strong>　话筒、主持提示卡、童年 AI 视频。
+
+各位长辈、各位亲朋好友，中午好！欢迎大家来参加今天的婚礼。仪式马上开始了，请大家就座。新人准备了一段小时候的影像，想请大家一起看看。请看大屏幕。
+【最后一句说完，暖场主持退到一旁。音控 12:05 播放童年 AI 视频。】</div></div>
+      <div class="script-block"><h3 class="script-title">12:08 新郎新娘｜入场后共同主持</h3><div class="script-body"><strong>负责人</strong>　音控切入场曲，新人接棒主持，亲友递话筒，双方父母依次致辞，摄影师跟拍。
+<strong>物料</strong>　入场曲、两支话筒、纸质主持稿、父母发言稿（如有）、拍摄设备。
+
+【童年视频片尾接入场曲。新人携手走到主桌前，站定后音乐压低，亲友递上两支话筒。】
+新郎：各位长辈、各位亲朋好友，中午好！我是新郎，[新郎名字]。刚才大屏幕里的那个小男孩，就是我。
+新娘：刚才那个小女孩是我，我是今天的新娘，[新娘名字]。谢谢大家今天来到这里。接下来的环节，由我们俩来主持。
+新郎：今天能在遂宁和大家坐在一起，我特别高兴。接下来想请双方爸妈和大家说几句话。
+新娘：有请双方父母，大家给他们一点掌声！
+【两边按彩排顺序发言，合计约 5 分钟。亲友递话筒。】</div></div>
+      <div class="script-block"><h3 class="script-title">父母致辞后｜新娘致谢与开席</h3><div class="script-body"><strong>负责人</strong>　新娘致谢，酒店宴会团队确认首道菜上桌，新人共同带领举杯。
+<strong>物料</strong>　话筒、致谢提示卡、杯具、酒水或饮料。
+
+新娘：谢谢爸妈，也谢谢今天专程来参加婚礼的各位长辈和朋友。谢谢大家一直以来对我们的照顾，今天能和大家一起吃这顿饭，我们特别开心。请大家先坐一会儿，等第一道菜上来，我们一起举杯。
+【酒店确认第一道菜上桌后，新人举杯。】
+新郎：来，大家一起举杯。祝大家吃得开心！
+合：谢谢大家，开席！</div></div>
     </section>
 
     <!-- ========== 前置准备清单 ========== -->
@@ -368,7 +396,7 @@ tr:hover .row-del, .script-block:hover .row-del { opacity: 1; }
             </thead>
             <tbody>
               <tr><td contenteditable="true">男方婚礼场地</td><td contenteditable="true">（待填日期）</td><td contenteditable="true">（待填，如：XX酒店宴会厅）</td><td contenteditable="true">（待填详细地址）</td><td contenteditable="true">（如：中式红金 / 西式简约 / 户外草坪 / 酒店宴会厅）</td><td contenteditable="true">（如：迎宾区、主舞台、桌花、灯光、大屏）</td><td><label class="done-check"><input type="checkbox">已定</label></td></tr>
-              <tr><td contenteditable="true">女方答谢宴场地</td><td contenteditable="true">（待填日期）</td><td contenteditable="true">（待填，如：XX酒楼）</td><td contenteditable="true">（待填详细地址）</td><td contenteditable="true">（如：中式红金 / 西式简约 / 户外草坪 / 酒店宴会厅）</td><td contenteditable="true">（如：迎宾区、主背景、桌花、音响）</td><td><label class="done-check"><input type="checkbox">已定</label></td></tr>
+              <tr><td contenteditable="true">女方婚礼场地</td><td contenteditable="true">（待填日期）</td><td contenteditable="true">（待填，如：XX酒楼）</td><td contenteditable="true">（待填详细地址）</td><td contenteditable="true">（如：中式红金 / 西式简约 / 户外草坪 / 酒店宴会厅）</td><td contenteditable="true">（如：迎宾区、主背景、桌花、音响）</td><td><label class="done-check"><input type="checkbox">已定</label></td></tr>
             </tbody>
           </table>
         </div>
@@ -664,7 +692,7 @@ function exportExcel(which) {
   if (which === 'bride' || which === 'all') {
     const ws = XLSX.utils.aoa_to_sheet(tableToAOA(document.getElementById('brideTable')));
     ws['!cols'] = [{wch:13},{wch:16},{wch:46},{wch:34},{wch:30}];
-    XLSX.utils.book_append_sheet(wb, ws, '女方答谢宴流程');
+    XLSX.utils.book_append_sheet(wb, ws, '女方婚礼流程');
   }
   if (which === 'checklist' || which === 'all') {
     const venueAoa = [['场次', '日期', '场地名称', '地址', '现场风格类型', '现场布置准备', '已定好']];
@@ -692,7 +720,7 @@ function exportExcel(which) {
     });
   }
 
-  const names = { groom: '男方婚礼流程', bride: '女方答谢宴流程', checklist: '前置准备清单' };
+  const names = { groom: '男方婚礼流程', bride: '女方婚礼流程', checklist: '前置准备清单' };
   XLSX.writeFile(wb, `备婚-${names[which] || '全部'}.xlsx`);
   toast('Excel 已开始下载 ❤');
 }
